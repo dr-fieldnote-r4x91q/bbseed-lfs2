@@ -1,2 +1,1 @@
-# bbseed-lfs2
-security research fixture
+BBLFSCTL-bbseed-lfs2
